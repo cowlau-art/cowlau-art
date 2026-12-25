@@ -2,6 +2,8 @@
 
 Analyst with an investment banking background. I build tools that check market signals against data instead of taking them on faith.
 
+My site: [jameskaholau.com](https://jameskaholau.com/), with project write-ups on energy, data centers, AI and finance.
+
 **Projects**
 
 | Project | What it does |
